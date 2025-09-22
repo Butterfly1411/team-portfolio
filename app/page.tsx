@@ -35,22 +35,22 @@ export default function Home() {
 
   const teamMembers = [
     {
-      name: "Alex Johnson",
+      name: "Javohir",
       role: "React Developer",
       description: "Specialist in React, Next.js and modern frontend architecture",
-      avatar: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop"
+      avatar: 'https://i.postimg.cc/JhLTGwyM/photo-2025-09-04-13-32-05.jpg'
     },
     {
-      name: "Sarah Chen",
+      name: "Sabohat",
       role: "UI/UX Designer",
       description: "Creative designer focused on user experience and modern interfaces",
-      avatar: "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop"
+      avatar: "https://i.postimg.cc/zfNr5c8R/photo-2025-09-22-08-37-13.jpg"
     },
     {
-      name: "Mike Rodriguez",
+      name: "Xislatbek",
       role: "Frontend Developer",
       description: "Expert in HTML, CSS, JavaScript and responsive web development",
-      avatar: "https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop"
+      avatar: "https://i.postimg.cc/nrB2H0HC/photo-2025-04-08-21-51-38.jpg"
     }
   ];
 
