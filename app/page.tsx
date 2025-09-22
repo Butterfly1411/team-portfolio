@@ -176,7 +176,7 @@ export default function Home() {
       </nav>
 
       {/* Home Section */}
-      <section id="home" className="min-h-screen flex items-center justify-center pt-16">
+      <section id="home" className="min-h-screen flex items-center justify-center pt-16 overflow-x-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="relative">
             <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full blur-3xl opacity-20 transform scale-150"></div>
